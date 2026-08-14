@@ -1,0 +1,27 @@
+{
+  "name": "quantx_frontend_new",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^6.0.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "motion": "^12.23.24"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.2",
+    "vite": "^8.0.12"
+  }
+}

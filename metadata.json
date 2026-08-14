@@ -1,0 +1,6 @@
+{
+  "name": "QuantX",
+  "description": "Premium multi-tenant financial operations platform for Jamaican businesses, featuring CloudStack document ingestion and TaxFlow GCT analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

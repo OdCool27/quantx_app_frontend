@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2296 >>
+stream
+BT
+/F1 11 Tf
+50 742 Td
+14 TL
+(QuantX TaxFlow Detailed AI Report) Tj
+T*
+(Period: June 2026) Tj
+T*
+(Generated: 2026-06-10T18:51:15.927373-05:00) Tj
+T*
+( ) Tj
+T*
+(Executive Summary) Tj
+T*
+(June 2026 closed with income of JMD 700000.00 and expense of JMD 370000.00. Net tax moved by JMD) Tj
+T*
+(79500.00 versus May 2026, driven by output tax of JMD 135000.00 and input tax of JMD 55500.00.) Tj
+T*
+(Top income driver: INV-1007 | App Development | Mobile app  \(300000.00\). Top expense driver:) Tj
+T*
+(INV-1010 | Equipment | Computer hardware \(250000.00\). 0 record\(s\) still require review, and 0) Tj
+T*
+(record\(s\) were exempted by GCT certificate.) Tj
+T*
+( ) Tj
+T*
+(Portfolio Totals) Tj
+T*
+(Income: JMD 700000.00) Tj
+T*
+(Expense: JMD 370000.00) Tj
+T*
+(Output Tax: JMD 135000.00) Tj
+T*
+(Input Tax: JMD 55500.00) Tj
+T*
+(Net Tax: JMD 79500.00) Tj
+T*
+(Income Delta vs May 2026: JMD 700000.00) Tj
+T*
+(Expense Delta vs May 2026: JMD 370000.00) Tj
+T*
+( ) Tj
+T*
+(Risk and Review) Tj
+T*
+(0 record\(s\) remain pending review.) Tj
+T*
+(1 record\(s\) were manually fixed in the selected period.) Tj
+T*
+(0 record\(s\) were exempted through matched GCT certificates.) Tj
+T*
+( ) Tj
+T*
+(Drivers Behind Net Tax Movement) Tj
+T*
+(Net tax increased because taxable income and output tax outpaced recoverable input tax in the) Tj
+T*
+(selected period.) Tj
+T*
+( ) Tj
+T*
+(Top Uploaded Records) Tj
+T*
+(No date | INV-1007 | App Development | Mobile app  | INCOME | JMD 300000.00 | HUMAN_REVIEWED) Tj
+T*
+(No date | INV-1010 | Equipment | Computer hardware | EXPENSE | JMD 250000.00 | APPROVED) Tj
+T*
+(No date | INV-1001 | Website Design | Frontend dev | INCOME | JMD 150000.00 | APPROVED) Tj
+T*
+(No date | INV-1005 | Consulting | Business consult | INCOME | JMD 120000.00 | APPROVED) Tj
+T*
+(No date | INV-1009 | Training | Staff training ses | INCOME | JMD 80000.00 | APPROVED) Tj
+T*
+(No date | INV-1004 | Software License | Annual sof | EXPENSE | JMD 75000.00 | APPROVED) Tj
+T*
+(No date | INV-1003 | Logo Design | Brand identity  | INCOME | JMD 50000.00 | APPROVED) Tj
+T*
+(No date | INV-1002 | Hosting | Monthly server host | EXPENSE | JMD 20000.00 | APPROVED) Tj
+T*
+( ) Tj
+T*
+(Recommendations) Tj
+T*
+(Review high-value expenses and ensure every exempt transaction has a supporting GCT certificate) Tj
+T*
+(attached.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000186 00000 n 
+0000000312 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2660
+%%EOF

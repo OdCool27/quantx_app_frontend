@@ -1,0 +1,11 @@
+Invoice number,Item name,Item description,Income/Expense,Amount,Currency,Pre-calculated GCT,Calculated GCT
+INV-1001,Website Design,Frontend development service,Income,150000,JMD,22500,
+INV-1002,Hosting,Monthly server hosting,Expense,20000,JMD,3000,
+INV-1003,Logo Design,Brand identity creation,Income,50000,JMD,7500,
+INV-1004,Software License,Annual software subscription,Expense,75000,JMD,11250,
+INV-1005,Consulting,Business consulting service,Income,120000,JMD,18000,
+INV-1006,Office Supplies,Stationery purchase,Expense,15000,JMD,2250,
+INV-1007,App Development,Mobile app development milestone,Income,300000,JMD,45000,
+INV-1008,Internet,Monthly internet bill,Expense,10000,JMD,1500,
+INV-1009,Training,Staff training session,Income,80000,JMD,12000,
+INV-1010,Equipment,Computer hardware purchase,Expense,250000,JMD,37500,
