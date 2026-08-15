@@ -33,7 +33,20 @@ import type {
 } from './types'
 
 const TOKEN_KEY = 'quantx.token'
-const API_BASE = String(import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/+$/, '')
+
+function normalizeApiBaseUrl(value: string | undefined) {
+  const raw = String(value ?? '/api').trim()
+  const normalized = raw.replace(/\/+$/, '')
+  if (!normalized || normalized === '/') {
+    return '/api'
+  }
+  if (normalized.endsWith('/api')) {
+    return normalized
+  }
+  return `${normalized}/api`
+}
+
+const API_BASE = normalizeApiBaseUrl(import.meta.env.VITE_API_BASE_URL)
 const READ_TIMEOUT_MS = Number(import.meta.env.VITE_API_TIMEOUT_MS || 20000)
 const DEFAULT_TIMEOUT_MS = Number.isFinite(READ_TIMEOUT_MS) && READ_TIMEOUT_MS > 0 ? READ_TIMEOUT_MS : 20000
 
