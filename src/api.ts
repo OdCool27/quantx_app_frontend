@@ -144,7 +144,8 @@ class ApiClient {
 
   private async request<T>(path: string, options: RequestOptions = {}): Promise<T> {
     const headers: HeadersInit = {}
-    if (this.token) {
+    const isAuthRequest = path === '/auth/login' || path.startsWith('/auth/login?')
+    if (this.token && !isAuthRequest) {
       headers.Authorization = `Bearer ${this.token}`
     }
     if (!options.isMultipart && options.body != null) {
@@ -215,6 +216,7 @@ class ApiClient {
   }
 
   async login(email: string, password: string) {
+    this.setToken(null)
     const response = await this.request<AuthResponse>('/auth/login', {
       method: 'POST',
       body: JSON.stringify({ email, password }),
